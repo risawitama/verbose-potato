@@ -1,1 +1,1 @@
-## Why do fish live in salt water? Because pepper makes them sneeze!
+## A butcher accidentally backed into his meat grinder and got a little behind in his work that day.
