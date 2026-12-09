@@ -1,1 +1,1 @@
-## What concert costs only 45 cents? 50 cent featuring Nickelback.
+## Why is no one friends with Dracula? Because he's a pain in the neck.
