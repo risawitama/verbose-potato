@@ -1,1 +1,1 @@
-## Why is no one friends with Dracula? Because he's a pain in the neck.
+## My boss told me to attach two pieces of wood together... I totally nailed it!
