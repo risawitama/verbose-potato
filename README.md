@@ -1,1 +1,1 @@
-## My boss told me to attach two pieces of wood together... I totally nailed it!
+## I knew a guy who collected candy canes, they were all in mint condition
