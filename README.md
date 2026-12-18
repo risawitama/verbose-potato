@@ -1,1 +1,1 @@
-## I knew a guy who collected candy canes, they were all in mint condition
+## My dog used to chase people on a bike a lot. It got so bad I had to take his bike away.
