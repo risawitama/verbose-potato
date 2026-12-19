@@ -1,1 +1,1 @@
-## Writing with a broken pencil is pointless.
+## I couldn't get a reservation at the library. They were completely booked.
