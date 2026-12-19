@@ -1,1 +1,1 @@
-## Sore throats are a pain in the neck!
+## Writing with a broken pencil is pointless.
