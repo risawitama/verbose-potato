@@ -1,1 +1,1 @@
-## What do you get if you cross a turkey with a ghost? A poultry-geist!
+## I tried taking some high resolution photos of local farmland, but they all turned out a bit grainy.
