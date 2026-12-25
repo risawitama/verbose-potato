@@ -1,1 +1,1 @@
-## I hate perforated lines, they're tearable.
+## How do you find Will Smith in the snow?  Look for fresh prints.
