@@ -1,1 +1,1 @@
-## Remember, the best angle to approach a problem from is the "try" angle.
+## Why did the man run around his bed? Because he was trying to catch up on his sleep!
