@@ -1,1 +1,1 @@
-## What happens to a frog's car when it breaks down? It gets toad.
+## Why was the robot angry? Because someone kept pressing his buttons!
