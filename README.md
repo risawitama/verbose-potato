@@ -1,1 +1,1 @@
-## Why was it called the dark ages? Because of all the knights. 
+## A man walked in to a bar with some asphalt on his arm. He said “Two beers please, one for me and one for the road.”
